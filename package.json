@@ -1,0 +1,14 @@
+{
+  "name": "vera-bot",
+  "version": "1.0.0",
+  "description": "magicpin Vera AI Challenge — stateful merchant message bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2"
+  }
+}
